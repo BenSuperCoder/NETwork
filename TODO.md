@@ -11,10 +11,12 @@
 
 ## App Store Readiness
 
-- [ ] Create and assign a complete Mac AppIcon set.
-- [ ] Finalize public app metadata: category, copyright, display name, description, screenshots, keywords, and support URL.
-- [ ] Confirm the final public app name and bundle identifier.
+- [x] Create and assign a complete Mac AppIcon set.
+- [x] Draft public app metadata: category, copyright, display name, description, screenshots, keywords, support text, and privacy policy text.
+- [x] Confirm the current app name and bundle identifier in Xcode.
+- [x] Lower the macOS deployment target from `26.5` to `14.0`.
+- [ ] Publish the support and privacy policy text to public URLs.
+- [ ] Capture final App Store screenshots.
 - [ ] Complete App Store Connect privacy disclosures for the local-only data model.
 - [ ] Run manual QA on a clean Mac install: account creation, drafting, import/export backups, token purchases, and relaunch persistence.
 - [ ] Archive a Release build using the production Apple Developer team.
-- [ ] Review whether the macOS deployment target should be lowered from `26.5`.
